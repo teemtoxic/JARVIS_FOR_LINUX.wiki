@@ -1,0 +1,1 @@
+https://github.com/teemtoxic/JARVIS_FOR_LINUX.wiki.git
